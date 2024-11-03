@@ -28,7 +28,7 @@ This chapter explains basic principle of operation of LCD.
 Nokia 5110 display module uses a variant of the Serial Peripheral Protocol (SPI) for communication with primary (master) device. The main thing that distinguishes it from the standard, is that this communication is one way only, which means that LCD can only receive data. The display also features additional signal ports like RST, that are not present in standard SPI. Port properties are explained in detail in [pinout chapter](#pinout---pin-functions), refer to this chapter for details on how the display operates.
 
 ### Pinout - pin functions
-![Sticknote](https://danceswithmachines.github.io/assets/pico_LCD_lib/sticknote.jpg)</br>
+![Sticknote](./sticknote.jpg)</br>
 Pinout and functions:
 * LED - display backlight. Can be connected to power source, or be controlled digitally via PWM (not part of library).
 * SCLK - SERIAL CLOCK (SPI STANDARD) - Used to establish communication speed. Display supports maximum SPI speed of 4Mhz.
@@ -50,7 +50,7 @@ Attention should be paid to the acronyms corresponding to each SPI LINE like: SC
 
 ### Connecting LCD to Pi Pico
 Below is an example of connecting 5110 LCD display to Raspberry Pi Pico.</br>
-![Connection scheme](https://danceswithmachines.github.io/assets/pico_LCD_lib/connection_scheme.png)</br>
+![Connection scheme](./connection_scheme.png)</br>
 Note: Pi Pico picture was taken from the previous picture, provided by Raspberry Pi Team.
 
 The basics of connecting the display to Pi Pico are as follow:
